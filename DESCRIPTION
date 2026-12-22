@@ -1,0 +1,34 @@
+Package: bnmops
+Type: Package
+Title: Hybrid Bayesian Network Using Mixtures of Polynomials with Tails
+        (tMoPs)
+Version: 0.1.0
+Authors@R: c(
+    person("Juan C.", "Luengo", , "jll249@inlumine.ual.es", role = c("aut", "cre")),
+    person("Dario", "Ramos-Lopez", , "dramoslopez@ual.es", role = "aut"),
+    person("Rafael", "Rumi", , "rrumi@ual.es", role = "aut")
+  )
+Description: Provides tools for modeling hybrid Bayesian networks using Mixtures of 
+    Polynomials with Tails (tMoPs) without structural constraints. Implements structure 
+    learning algorithms, parametric estimation, model validation routines, and prediction 
+    methods.
+License: GPL (>= 3)
+Encoding: UTF-8
+LazyData: true
+Imports: bnlearn, ggplot2, graph, igraph, infotheo, KernSmooth,
+        patchwork, polynom, R6, Rgraphviz, stats
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.3
+Depends: R (>= 3.5)
+Collate: 'variable.R' 'mopPiece.R' 'mop.R' 'continuousVar.R' 'data.R'
+        'discreteDistrib.R' 'discreteVar.R' 'makeTestingNet.R' 'net.R'
+        'psContinuousVar.R' 'tmop.R' 'utilitiy.R'
+NeedsCompilation: no
+Packaged: 2026-11-27 12:36:13 UTC; Juan Carlos
+Author: Juan C. Luengo [aut, cre],
+  Dario Ramos-Lopez [aut],
+  Rafael Rumi [aut]
+Maintainer: Juan C. Luengo <jll249@inlumine.ual.es>
+Repository: CRAN
+Date/Publication: 2026-12-22 14:00:02 UTC
